@@ -4,7 +4,8 @@ Projeto de controle da bancada **Ball and Beam** da TecQuipment, desenvolvido na
 
 Feito em **MATLAB/Simulink**.
 
-<!-- [PREENCHER] Coloque aqui uma imagem ou GIF: ex. ![Resposta ao degrau](docs/resposta_degrau.png) -->
+<img width="2042" height="761" alt="image" src="https://github.com/user-attachments/assets/f153304f-ccc9-4960-839d-671fb5569f21" />
+
 
 ## Resultados (simulação)
 
@@ -33,23 +34,21 @@ Gx(s) = 0,29 / s²
 
 ## Estrutura do repositório
 
-<!-- [PREENCHER] Ajuste para os nomes reais dos seus arquivos -->
-
-```
 ball-and-beam/
 ├── README.md
-├── matlab/        # scripts de modelagem e projeto dos controladores
-├── simulink/      # modelos da malha interna e externa
-└── docs/          # gráficos e imagens dos resultados
-```
+├── BallAndBeam.docx               # gráficos e imagens dos resultados
+└── BallAndBeam
+    ├── BallAndBeam.m              # projeto do controlador, filtro e plotagem do gráfico de referência e calculado
+    ├── BallAndBeamSimulink.slx    #Projeto em malha fechada com scope para visualização em tempo real da resposta ao degrau
+    └──open_loop_ball.mat          #Degrau de referência usado de base para cálculos
 
 ## Como executar
 
 1. Abra o MATLAB e entre na pasta do projeto.
-2. Execute o script de projeto dos controladores: `[PREENCHER: nome_do_script.m]`.
-3. Abra o modelo do Simulink: `[PREENCHER: nome_do_modelo.slx]` e rode a simulação.
+2. Execute o script de projeto dos controladores: BallAndBeam.m.
+3. Abra o modelo do Simulink: BallAndBeamSimulink.slx e rode a simulação.
 
-**Requisitos:** MATLAB e Simulink `[PREENCHER: versão, e Control System Toolbox se usou]`.
+**Requisitos:** MATLAB R2026a e Simulink com Control System Toolbox.
 
 ## O que aprendi
 
@@ -61,6 +60,5 @@ ball-and-beam/
 ## Autoria
 
 Pedro Weinheber Pereira, Engenharia de Computação, PUCPR.
-<!-- [PREENCHER] Se foi em grupo, liste os colegas. -->
 
 [LinkedIn](https://linkedin.com/in/pedroweinpereira)
